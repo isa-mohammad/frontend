@@ -58,12 +58,7 @@ const DashboardPage = () => {
     }
   }, [deleteHobbyMutation]);
 
-  const handleScrollUp = useCallback(() => { 
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth',
-    });
-  },[])
+
   // Logic to determine what type of loading we are in
   const isInitialLoading = isLoading && !data;
   const isSearching = isFetching && search.length > 0;

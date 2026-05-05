@@ -13,7 +13,7 @@ const ForgotPasswordPage = () => {
   const [confirmPassword, setConfirmPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
-  const navigate = useNavigate();
+
 
   const handleSendOTP = async (e: React.FormEvent) => {
     e.preventDefault();

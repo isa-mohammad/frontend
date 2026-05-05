@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useCallback } from 'react';
+import { useState, useMemo, useCallback } from 'react';
 import { useFoods, useCreateFood, useUpdateFood, useDeleteFood } from '../hooks/useFoods';
 import { Plus, Loader2, UtensilsCrossed } from 'lucide-react';
 import type { Food } from '../services/food.service';

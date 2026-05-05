@@ -64,7 +64,7 @@ export const useHobbyStore = create<HobbyState>()(
       
       clearSelection: () => set({ selectedHobbyIds: [] }),
       
-      openModal: (id = null) => set({ isModalOpen: true, editingHobbyId: id }),
+      openModal: (id) => set({ isModalOpen: true, editingHobbyId: id ?? null }),
       
       closeModal: () => set({ isModalOpen: false, editingHobbyId: null }),
       

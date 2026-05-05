@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useRegister } from '../hooks/useAuth';
 import { User, Mail, Lock, Loader2, AlertCircle } from 'lucide-react';
@@ -11,15 +11,7 @@ const RegisterPage = () => {
     role: 'user',
   });
 
-  const [familyInfo, setFamilyInfo] = useState({
-    brother: '',
-    sister: '',
-    isSingleChild: false,
-    mother: '',
-    father: '',
-    child: '',
-    siblings: ''
-  })
+
   const registerMutation = useRegister();
 
   const handleSubmit = (e: React.FormEvent) => {

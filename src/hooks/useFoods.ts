@@ -1,5 +1,5 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
-import { getFoods, createFood, updateFood, deleteFood, type Food } from '../services/food.service';
+import { getFoods, createFood, updateFood, deleteFood } from '../services/food.service';
 
 export const useFoods = () => {
   return useQuery({
